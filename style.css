@@ -1,0 +1,109 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  min-height: 100vh;
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+h1 {
+  margin-top: 20px;
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+/* Choices container */
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 50px 0;
+}
+
+/* Each choice */
+.choice {
+  background: white;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Images */
+.choice img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Hover effect */
+.choice:hover {
+  transform: scale(1.15);
+  background: #ffd166;
+}
+
+/* Scoreboard */
+.score-board {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 20px;
+}
+
+/* Score boxes */
+.score {
+  background: rgba(255,255,255,0.15);
+  padding: 20px 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+/* Score numbers */
+.score p:first-child {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* Message box */
+.msg-container {
+  margin-top: 40px;
+}
+
+#msg {
+  display: inline-block;
+  background: #ffd166;
+  color: black;
+  padding: 12px 30px;
+  font-size: 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .choices {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .choice img {
+    width: 90px;
+    height: 90px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
